@@ -1,0 +1,3 @@
+# KPM build artifacts
+*.kpm
+*.o
